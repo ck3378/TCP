@@ -1,0 +1,8 @@
+sender
+receiver
+*.zip
+ck3378/
+mn_test/
+*.bin
+*.log
+.DS_Store
